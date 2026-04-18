@@ -1,0 +1,1542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>AWS Cloud Practitioner – Servicios en Alcance (CLF‑C02)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+  --bg:#0b1020;
+  --card:#111827;
+  --accent:#38bdf8;
+  --text:#e5e7eb;
+  --muted:#94a3b8;
+  --border:#1f2937;
+}
+body{
+  margin:0;
+  font-family:Inter,system-ui,sans-serif;
+  background:linear-gradient(180deg,#020617,var(--bg));
+  color:var(--text);
+}
+header{
+  text-align:center;
+  padding:3rem 1.5rem;
+}
+header h1{font-size:2.3rem;margin-bottom:.5rem;}
+header p{color:var(--muted);max-width:900px;margin:auto;}
+
+main{
+  max-width:1300px;
+  margin:auto;
+  padding:2rem 1.5rem 4rem;
+}
+section{margin-bottom:3.5rem;}
+section h2{
+  font-size:1.6rem;
+  border-left:5px solid var(--accent);
+  padding-left:.75rem;
+  margin-bottom:1.5rem;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:1.5rem;
+}
+.card{
+  background:linear-gradient(145deg,#0b1220,var(--card));
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:1.5rem;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 12px 35px rgba(56,189,248,.15);
+}
+.service-title{
+  font-size:1.05rem;
+  font-weight:600;
+  margin-bottom:.5rem;
+}
+.service-title span{color:var(--accent);}
+.description{font-size:.94rem;}
+.keywords{
+  margin-top:1rem;
+  font-size:.8rem;
+  color:var(--muted);
+}
+footer{
+  border-top:1px solid var(--border);
+  text-align:center;
+  padding:2rem;
+  font-size:.85rem;
+  color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+<header>
+<h1>AWS Certified Cloud Practitioner (CLF‑C02)</h1>
+</header>
+
+<main>
+
+
+<section>
+<h2>☁️ Beneficios de migrar a la nube de AWS</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Reducción de costos
+    </div>
+    <p class="description">
+      Elimina la inversión inicial en hardware y reduce costos operativos mediante un modelo de pago por uso.
+    </p>
+    <div class="keywords">pago por uso, optimización de costos</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Escalabilidad y elasticidad
+    </div>
+    <p class="description">
+      Permite aumentar o reducir recursos automáticamente según la demanda.
+    </p>
+    <div class="keywords">escalado automático, elasticidad</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Mayor agilidad
+    </div>
+    <p class="description">
+      Aprovisiona infraestructura y servicios en minutos, acelerando el desarrollo y la innovación.
+    </p>
+    <div class="keywords">agilidad, time-to-market</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Alta disponibilidad y confiabilidad
+    </div>
+    <p class="description">
+      Diseños tolerantes a fallos usando regiones y zonas de disponibilidad de AWS.
+    </p>
+    <div class="keywords">alta disponibilidad, resiliencia</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Seguridad avanzada
+    </div>
+    <p class="description">
+      Protección integral con el modelo de responsabilidad compartida y servicios de seguridad integrados.
+    </p>
+    <div class="keywords">seguridad, responsabilidad compartida</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Alcance global
+    </div>
+    <p class="description">
+      Infraestructura distribuida globalmente para baja latencia y mejor experiencia del usuario.
+    </p>
+    <div class="keywords">regiones, baja latencia</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Innovación continua
+    </div>
+    <p class="description">
+      Acceso a servicios avanzados como analítica, machine learning, IoT y serverless.
+    </p>
+    <div class="keywords">innovación, servicios administrados</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Enfoque en el negocio
+    </div>
+    <p class="description">
+      AWS gestiona la infraestructura para que los equipos se concentren en el valor del negocio.
+    </p>
+    <div class="keywords">productividad, operación</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🚀 AWS Cloud Adoption Framework (AWS CAF)</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      ¿Qué es AWS CAF?
+    </div>
+    <p class="description">
+      Marco de trabajo que ayuda a las organizaciones a planificar y acelerar su adopción de la nube de AWS de forma estructurada.
+    </p>
+    <div class="keywords">cloud adoption, framework</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Negocio
+    </div>
+    <p class="description">
+      Alinea los objetivos de negocio con la estrategia de adopción de la nube.
+    </p>
+    <div class="keywords">valor, estrategia</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Personas
+    </div>
+    <p class="description">
+      Desarrolla habilidades, capacitación y cambio organizacional.
+    </p>
+    <div class="keywords">skills, cultura</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Gobierno
+    </div>
+    <p class="description">
+      Establece políticas, controles y gestión de riesgos en la nube.
+    </p>
+    <div class="keywords">governance, compliance</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Plataforma
+    </div>
+    <p class="description">
+      Define la arquitectura tecnológica y la infraestructura en AWS.
+    </p>
+    <div class="keywords">arquitectura, infraestructura</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Seguridad
+    </div>
+    <p class="description">
+      Diseña controles de seguridad alineados al modelo de responsabilidad compartida.
+    </p>
+    <div class="keywords">security, shared responsibility</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Perspectiva de Operaciones
+    </div>
+    <p class="description">
+      Gestiona operaciones, monitoreo y mejora continua en la nube.
+    </p>
+    <div class="keywords">operations, monitoring</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🏛️ Marco de AWS Well-Architected</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      ¿Qué es el Marco Well-Architected?
+    </div>
+    <p class="description">
+      Conjunto de prácticas recomendadas para diseñar y operar sistemas seguros, eficientes y confiables en AWS.
+    </p>
+    <div class="keywords">best practices, arquitectura</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Excelencia Operativa
+    </div>
+    <p class="description">
+      Permite ejecutar y monitorear sistemas, mejorar procesos y responder a eventos de operación.
+    </p>
+    <div class="keywords">operaciones, automatización</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Seguridad
+    </div>
+    <p class="description">
+      Protege la información, sistemas y activos mediante controles de seguridad y gestión de riesgos.
+    </p>
+    <div class="keywords">seguridad, protección de datos</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Confiabilidad
+    </div>
+    <p class="description">
+      Garantiza que un sistema pueda recuperarse de fallos y adaptarse a cambios en la demanda.
+    </p>
+    <div class="keywords">alta disponibilidad, resiliencia</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Eficiencia del Rendimiento
+    </div>
+    <p class="description">
+      Usa los recursos de manera eficiente para cumplir los requisitos del sistema.
+    </p>
+    <div class="keywords">performance, optimización</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Optimización de Costos
+    </div>
+    <p class="description">
+      Evita gastos innecesarios y maximiza el valor del negocio.
+    </p>
+    <div class="keywords">costos, ahorro</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Pilar de Sostenibilidad
+    </div>
+    <p class="description">
+      Reduce el impacto ambiental de las cargas de trabajo en la nube.
+    </p>
+    <div class="keywords">sustainability, eficiencia energética</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🛠️ Planes de AWS Support</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Basic – <span>AWS Basic Support</span>
+    </div>
+    <p class="description">
+      Soporte incluido sin costo adicional con acceso a documentación, foros y AWS Trusted Advisor (chequeos básicos).
+    </p>
+    <div class="keywords">gratuito, documentación, soporte básico</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Developer – <span>AWS Developer Support</span>
+    </div>
+    <p class="description">
+      Soporte técnico durante horario laboral para desarrollo y pruebas de aplicaciones.
+    </p>
+    <div class="keywords">desarrollo, email support</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Business – <span>AWS Business Support</span>
+    </div>
+    <p class="description">
+      Soporte 24/7 para cargas de trabajo en producción y tiempos de respuesta más rápidos.
+    </p>
+    <div class="keywords">producción, 24/7, critical workloads</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Enterprise – <span>AWS Enterprise Support</span>
+    </div>
+    <p class="description">
+      Soporte avanzado con un Technical Account Manager (TAM) dedicado y gestión proactiva.
+    </p>
+    <div class="keywords">TAM, misión crítica, soporte avanzado</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🌍 Infraestructura global de AWS</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Regiones de AWS
+    </div>
+    <p class="description">
+      Ubicaciones geográficas independientes donde AWS aloja centros de datos para ofrecer baja latencia y cumplimiento.
+    </p>
+    <div class="keywords">regiones, ubicaciones geográficas</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Zonas de disponibilidad
+    </div>
+    <p class="description">
+      Centros de datos aislados dentro de una región que permiten alta disponibilidad y tolerancia a fallos.
+    </p>
+    <div class="keywords">availability zones, alta disponibilidad</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Centros de datos
+    </div>
+    <p class="description">
+      Instalaciones físicas altamente seguras donde se aloja la infraestructura de AWS.
+    </p>
+    <div class="keywords">data centers, seguridad física</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Puntos de presencia (Edge Locations)
+    </div>
+    <p class="description">
+      Ubicaciones utilizadas por servicios como Amazon CloudFront para entregar contenido con baja latencia.
+    </p>
+    <div class="keywords">edge locations, CDN</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Infraestructura global
+    </div>
+    <p class="description">
+      Red mundial diseñada para ofrecer escalabilidad, resiliencia y alto rendimiento a nivel global.
+    </p>
+    <div class="keywords">global infrastructure, resiliencia</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🏗️ Tipos de infraestructura y modelos de entrega en la nube</h2>
+<div class="grid">
+
+  <!-- Tipos de infraestructura -->
+  <div class="card">
+    <div class="service-title">
+      Infraestructura local (On‑Premises)
+    </div>
+    <p class="description">
+      La infraestructura se aloja físicamente en las instalaciones de la organización y es administrada completamente por ella.
+    </p>
+    <div class="keywords">on‑premises, hardware propio</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Infraestructura en la nube
+    </div>
+    <p class="description">
+      Recursos de TI proporcionados bajo demanda por proveedores como AWS, sin necesidad de administrar hardware físico.
+    </p>
+    <div class="keywords">cloud, pago por uso</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Infraestructura híbrida
+    </div>
+    <p class="description">
+      Combina infraestructura local y nube, permitiendo integración y migración gradual de cargas de trabajo.
+    </p>
+    <div class="keywords">hybrid, integración</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Infraestructura multicloud
+    </div>
+    <p class="description">
+      Uso de múltiples proveedores de nube para mayor flexibilidad y reducción de dependencia.
+    </p>
+    <div class="keywords">multicloud</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Infraestructura perimetral (Edge)
+    </div>
+    <p class="description">
+      Procesa datos cerca del usuario o dispositivo para reducir latencia y mejorar el rendimiento.
+    </p>
+    <div class="keywords">edge computing</div>
+  </div>
+
+  
+<div class="card">
+  <div class="service-title">
+    Infraestructura como Código (IaC)
+  </div>
+  <p class="description">
+    Provisión y gestión de infraestructura mediante código y plantillas automatizadas, en lugar de procesos manuales.
+  </p>
+  <div class="keywords">
+    AWS CloudFormation, AWS CDK, AWS Systems Manager
+  </div>
+</div>
+
+
+  <!-- Modelos de entrega -->
+  <div class="card">
+    <div class="service-title">
+      IaaS – <span>Infrastructure as a Service</span>
+    </div>
+    <p class="description">
+      AWS administra la infraestructura física, mientras el cliente controla sistemas operativos, redes y aplicaciones.
+    </p>
+    <div class="keywords">
+      EC2, EBS, VPC
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      PaaS – <span>Platform as a Service</span>
+    </div>
+    <p class="description">
+      AWS gestiona la infraestructura y la plataforma; el cliente se enfoca solo en el desarrollo y despliegue de aplicaciones.
+    </p>
+    <div class="keywords">
+      Elastic Beanstalk, RDS, AWS Lambda
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      SaaS – <span>Software as a Service</span>
+    </div>
+    <p class="description">
+      Aplicaciones completamente administradas por AWS o terceros, accesibles vía Internet.
+    </p>
+    <div class="keywords">
+      Amazon WorkSpaces, Amazon QuickSight, Amazon Connect
+    </div>
+  </div>
+
+  
+<div class="card">
+  <div class="service-title">
+    FaaS – <span>Function as a Service</span>
+  </div>
+  <p class="description">
+    Modelo de computación sin servidor que ejecuta funciones en respuesta a eventos, sin administrar infraestructura.
+  </p>
+  <div class="keywords">
+    AWS Lambda, serverless, eventos
+  </div>
+</div>
+
+
+</div>
+</section>
+
+
+<!-- Análisis -->
+<section>
+<h2>📊 Análisis</h2>
+<div class="grid">
+<div class="card"><div class="service-title">Athena – <span>Amazon Athena</span></div><p class="description">Consulta datos directamente en Amazon S3 usando SQL sin administrar servidores.</p><div class="keywords">SQL, análisis serverless, S3</div></div>
+<div class="card"><div class="service-title">EMR – <span>Amazon EMR</span></div><p class="description">Procesamiento de big data con frameworks como Hadoop y Spark.</p><div class="keywords">big data, Spark, Hadoop</div></div>
+<div class="card"><div class="service-title">Glue – <span>AWS Glue</span></div><p class="description">Servicio ETL administrado para preparar y transformar datos.</p><div class="keywords">ETL, data catalog</div></div>
+<div class="card"><div class="service-title">Kinesis – <span>Amazon Kinesis</span></div><p class="description">Procesa datos en tiempo real mediante streaming.</p><div class="keywords">streaming, tiempo real</div></div>
+<div class="card"><div class="service-title">OpenSearch – <span>Amazon OpenSearch Service</span></div><p class="description">Búsqueda, análisis y visualización de datos.</p><div class="keywords">search, logs, analytics</div></div>
+<div class="card"><div class="service-title">QuickSight – <span>Amazon QuickSight</span></div><p class="description">Visualización de datos e inteligencia empresarial.</p><div class="keywords">BI, dashboards</div></div>
+<div class="card"><div class="service-title">Redshift – <span>Amazon Redshift</span></div><p class="description">Data warehouse totalmente administrado.</p><div class="keywords">data warehouse, SQL</div></div>
+</div>
+</section>
+
+<!-- Integración de aplicaciones -->
+<section>
+<h2>🔗 Integración de aplicaciones</h2>
+<div class="grid">
+<div class="card"><div class="service-title">EventBridge – <span>Amazon EventBridge</span></div><p class="description">Bus de eventos que conecta aplicaciones usando eventos.</p><div class="keywords">event-driven</div></div>
+<div class="card"><div class="service-title">SNS – <span>Amazon Simple Notification Service</span></div><p class="description">Mensajería pub/sub y notificaciones.</p><div class="keywords">push, fan-out</div></div>
+<div class="card"><div class="service-title">SQS – <span>Amazon Simple Queue Service</span></div><p class="description">Colas de mensajes totalmente administradas.</p><div class="keywords">queues, desacoplamiento</div></div>
+<div class="card"><div class="service-title">Step Functions – <span>AWS Step Functions</span></div><p class="description">Orquesta flujos de trabajo serverless.</p><div class="keywords">workflows, estados</div></div>
+</div>
+</section>
+
+<section>
+<h2>🏢 Aplicaciones empresariales</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Connect – <span>Amazon Connect</span>
+    </div>
+    <p class="description">
+      Centro de contacto en la nube para atención al cliente de forma escalable y rentable.
+    </p>
+    <div class="keywords">contact center, call center, omnichannel</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      SES – <span>Amazon Simple Email Service</span>
+    </div>
+    <p class="description">
+      Servicio de envío de correos electrónicos transaccionales y de marketing.
+    </p>
+    <div class="keywords">email, SMTP, marketing</div>
+  </div>
+
+</div>
+</section>
+
+<!-- Administración financiera -->
+<section>
+<h2>💰 Administración financiera en la nube</h2>
+<div class="grid">
+<div class="card"><div class="service-title">AWS Budgets – <span>AWS Budgets</span></div><p class="description">Define alertas y límites de gasto.</p><div class="keywords">presupuestos</div></div>
+<div class="card"><div class="service-title">Cost Explorer – <span>AWS Cost Explorer</span></div><p class="description">Visualiza y analiza costos de AWS.</p><div class="keywords">costos, gráficos</div></div>
+<div class="card"><div class="service-title">Cost & Usage Reports – <span>Informes de costo y uso de AWS</span></div><p class="description">Reportes detallados de consumo.</p><div class="keywords">billing</div></div>
+<div class="card"><div class="service-title">Marketplace – <span>AWS Marketplace</span></div><p class="description">Compra software de terceros en AWS.</p><div class="keywords">software</div></div>
+</div>
+</section>
+
+
+<section>
+<h2>🖥️ Computación</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Batch – <span>AWS Batch</span>
+    </div>
+    <p class="description">
+      Ejecuta trabajos batch y cargas de trabajo por lotes de forma eficiente y totalmente administrada.
+    </p>
+    <div class="keywords">batch, jobs, procesamiento</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      EC2 – <span>Amazon Elastic Compute Cloud</span>
+    </div>
+    <p class="description">
+      Proporciona servidores virtuales escalables para ejecutar aplicaciones en la nube.
+    </p>
+    <div class="keywords">VMs, IaaS, cómputo</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Elastic Beanstalk – <span>AWS Elastic Beanstalk</span>
+    </div>
+    <p class="description">
+      Despliega y gestiona aplicaciones automáticamente sin administrar la infraestructura.
+    </p>
+    <div class="keywords">PaaS, despliegue</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Lightsail – <span>Amazon Lightsail</span>
+    </div>
+    <p class="description">
+      Servicio simplificado para crear aplicaciones y servidores de forma rápida.
+    </p>
+    <div class="keywords">simple, VPS</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Outposts – <span>AWS Outposts</span>
+    </div>
+    <p class="description">
+      Extiende la infraestructura de AWS a entornos on‑premises.
+    </p>
+    <div class="keywords">hybrid, on‑premises</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🗄️ Base de datos</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Aurora – <span>Amazon Aurora</span>
+    </div>
+    <p class="description">
+      Base de datos relacional compatible con MySQL y PostgreSQL, de alto rendimiento y totalmente administrada.
+    </p>
+    <div class="keywords">relacional, alta disponibilidad</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      DocumentDB – <span>Amazon DocumentDB</span>
+    </div>
+    <p class="description">
+      Base de datos de documentos compatible con MongoDB.
+    </p>
+    <div class="keywords">NoSQL, documentos</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      DynamoDB – <span>Amazon DynamoDB</span>
+    </div>
+    <p class="description">
+      Base de datos NoSQL clave‑valor totalmente administrada y serverless.
+    </p>
+    <div class="keywords">NoSQL, key‑value, serverless</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      ElastiCache – <span>Amazon ElastiCache</span>
+    </div>
+    <p class="description">
+      Servicio de caché en memoria compatible con Redis y Memcached.
+    </p>
+    <div class="keywords">cache, in‑memory</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Neptune – <span>Amazon Neptune</span>
+    </div>
+    <p class="description">
+      Base de datos de grafos para relaciones altamente conectadas.
+    </p>
+    <div class="keywords">graph, relationships</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      RDS – <span>Amazon Relational Database Service</span>
+    </div>
+    <p class="description">
+      Servicio administrado de bases de datos relacionales en AWS.
+    </p>
+    <div class="keywords">SQL, relacional</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🧑‍💼 Computación para usuarios finales</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      AppStream 2.0 – <span>Amazon AppStream 2.0</span>
+    </div>
+    <p class="description">
+      Transmite aplicaciones de escritorio de forma segura a los usuarios desde la nube.
+    </p>
+    <div class="keywords">application streaming, escritorio remoto</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      WorkSpaces – <span>Amazon WorkSpaces</span>
+    </div>
+    <p class="description">
+      Servicio de escritorios virtuales administrados en la nube.
+    </p>
+    <div class="keywords">VDI, escritorios virtuales</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      WorkSpaces Secure Browser – <span>Navegador seguro Amazon WorkSpaces</span>
+    </div>
+    <p class="description">
+      Proporciona acceso seguro a aplicaciones web sin exponer datos locales.
+    </p>
+    <div class="keywords">secure browser, acceso web</div>
+  </div>
+
+</div>
+</section>
+
+
+
+<section>
+<h2>📦 Contenedores</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      ECR – <span>Amazon Elastic Container Registry</span>
+    </div>
+    <p class="description">
+      Repositorio administrado para almacenar, administrar y desplegar imágenes de contenedores Docker.
+    </p>
+    <div class="keywords">Docker, imágenes, registry</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      ECS – <span>Amazon Elastic Container Service</span>
+    </div>
+    <p class="description">
+      Orquesta y ejecuta contenedores de forma administrada sin necesidad de Kubernetes.
+    </p>
+    <div class="keywords">containers, orchestration</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      EKS – <span>Amazon Elastic Kubernetes Service</span>
+    </div>
+    <p class="description">
+      Ejecuta Kubernetes completamente administrado en AWS.
+    </p>
+    <div class="keywords">Kubernetes, K8s</div>
+  </div>
+
+</div>
+</section>
+
+<!-- Herramientas para desarrolladores -->
+<section>
+<h2>🧑‍💻 Herramientas para desarrolladores</h2>
+<div class="grid">
+<div class="card"><div class="service-title">CLI – <span>AWS Command Line Interface</span></div><p class="description">Administra AWS desde la línea de comandos.</p><div class="keywords">CLI, automatización</div></div>
+<div class="card"><div class="service-title">CodeBuild – <span>AWS CodeBuild</span></div><p class="description">Compila y prueba código automáticamente.</p><div class="keywords">CI</div></div>
+<div class="card"><div class="service-title">CodePipeline – <span>AWS CodePipeline</span></div><p class="description">Automatiza flujos CI/CD.</p><div class="keywords">CI/CD</div></div>
+<div class="card"><div class="service-title">X-Ray – <span>AWS X-Ray</span></div><p class="description">Analiza y depura aplicaciones distribuidas.</p><div class="keywords">tracing</div></div>
+</div>
+</section>
+
+<!-- Machine Learning -->
+<section>
+<h2>🤖 Machine Learning</h2>
+<div class="grid">
+<div class="card"><div class="service-title">SageMaker – <span>Amazon SageMaker AI</span></div><p class="description">Crea, entrena y despliega modelos de ML.</p><div class="keywords">ML</div></div>
+<div class="card"><div class="service-title">Rekognition – <span>Amazon Rekognition</span></div><p class="description">Análisis de imágenes y videos.</p><div class="keywords">visión</div></div>
+<div class="card"><div class="service-title">Polly – <span>Amazon Polly</span></div><p class="description">Convierte texto en voz.</p><div class="keywords">TTS</div></div>
+<!-- resto de ML sigue el mismo patrón -->
+</div>
+</section>
+
+<!-- Seguridad -->
+<section>
+<h2>🔐 Seguridad, identidad y cumplimiento</h2>
+<div class="grid">
+<div class="card"><div class="service-title">IAM – <span>AWS Identity and Access Management</span></div><p class="description">Gestiona identidades y permisos.</p><div class="keywords">roles, políticas</div></div>
+<div class="card"><div class="service-title">KMS – <span>AWS Key Management Service</span></div><p class="description">Administra claves de cifrado.</p><div class="keywords">encryption</div></div>
+<div class="card"><div class="service-title">Shield – <span>AWS Shield</span></div><p class="description">Protección contra ataques DDoS.</p><div class="keywords">DDoS</div></div>
+</div>
+</section>
+
+<section>
+<h2>🌐 Internet de las cosas (IoT)</h2>
+<div class="grid">
+  <div class="card">
+    <div class="service-title">IoT Core – <span>AWS IoT Core</span></div>
+    <p class="description">Conecta, gestiona e intercambia datos con dispositivos IoT de forma segura.</p>
+    <div class="keywords">IoT, dispositivos, MQTT</div>
+  </div>
+</div>
+</section>
+
+
+<section>
+<h2>🏗️ Administración y gobernanza</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Auto Scaling – <span>AWS Auto Scaling</span>
+    </div>
+    <p class="description">
+      Ajusta automáticamente la capacidad de los recursos según la demanda.
+    </p>
+    <div class="keywords">escalado automático, disponibilidad</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      CloudFormation – <span>AWS CloudFormation</span>
+    </div>
+    <p class="description">
+      Permite crear y administrar infraestructura como código mediante plantillas.
+    </p>
+    <div class="keywords">IaC, plantillas</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      CloudTrail – <span>AWS CloudTrail</span>
+    </div>
+    <p class="description">
+      Registra y audita las llamadas a la API de AWS.
+    </p>
+    <div class="keywords">auditoría, logging</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      CloudWatch – <span>Amazon CloudWatch</span>
+    </div>
+    <p class="description">
+      Monitorea métricas, logs y eventos de recursos y aplicaciones.
+    </p>
+    <div class="keywords">monitoring, métricas</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Compute Optimizer – <span>AWS Compute Optimizer</span>
+    </div>
+    <p class="description">
+      Recomienda configuraciones óptimas de recursos para reducir costos y mejorar rendimiento.
+    </p>
+    <div class="keywords">optimización, costos</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Config – <span>AWS Config</span>
+    </div>
+    <p class="description">
+      Evalúa configuraciones y cumplimiento de los recursos de AWS.
+    </p>
+    <div class="keywords">compliance, configuración</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Control Tower – <span>AWS Control Tower</span>
+    </div>
+    <p class="description">
+      Configura y gobierna entornos multi‑cuenta de forma automatizada.
+    </p>
+    <div class="keywords">multi‑account, gobernanza</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      AWS Health – <span>Panel de AWS Health</span>
+    </div>
+    <p class="description">
+      Proporciona información sobre el estado y eventos de los servicios de AWS.
+    </p>
+    <div class="keywords">estado, eventos</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      License Manager – <span>AWS License Manager</span>
+    </div>
+    <p class="description">
+      Gestiona licencias de software en entornos on‑premises y en AWS.
+    </p>
+    <div class="keywords">licencias</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Management Console – <span>Consola de administración de AWS</span>
+    </div>
+    <p class="description">
+      Interfaz web para administrar servicios y recursos de AWS.
+    </p>
+    <div class="keywords">web console</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Organizations – <span>AWS Organizations</span>
+    </div>
+    <p class="description">
+      Administra múltiples cuentas y políticas desde un solo lugar.
+    </p>
+    <div class="keywords">cuentas, políticas</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Service Catalog – <span>AWS Service Catalog</span>
+    </div>
+    <p class="description">
+      Permite a los usuarios aprovisionar recursos aprobados por la organización.
+    </p>
+    <div class="keywords">catálogo, control</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Service Quotas – <span>Service Quotas</span>
+    </div>
+    <p class="description">
+      Visualiza y administra los límites de servicio de AWS.
+    </p>
+    <div class="keywords">límites</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Systems Manager – <span>AWS Systems Manager</span>
+    </div>
+    <p class="description">
+      Automatiza tareas operativas y administra recursos a escala.
+    </p>
+    <div class="keywords">operaciones, automatización</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Trusted Advisor – <span>AWS Trusted Advisor</span>
+    </div>
+    <p class="description">
+      Ofrece recomendaciones de costos, seguridad y rendimiento.
+    </p>
+    <div class="keywords">best practices</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Well‑Architected Tool – <span>Herramienta de AWS Well‑Architected</span>
+    </div>
+    <p class="description">
+      Evalúa arquitecturas según los pilares de AWS Well‑Architected.
+    </p>
+    <div class="keywords">arquitectura, pilares</div>
+  </div>
+
+</div>
+</section>
+
+
+
+<section>
+<h2>🚚 Migración y transferencia</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Application Discovery – <span>AWS Application Discovery Service</span>
+    </div>
+    <p class="description">
+      Recopila y analiza información sobre aplicaciones on‑premises para planear migraciones.
+    </p>
+    <div class="keywords">assessment, discovery</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Application Migration – <span>AWS Application Migration Service</span>
+    </div>
+    <p class="description">
+      Migra servidores y aplicaciones a AWS con mínimo tiempo de inactividad.
+    </p>
+    <div class="keywords">lift & shift, migración</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      DMS – <span>AWS Database Migration Service</span>
+    </div>
+    <p class="description">
+      Migra bases de datos a AWS de forma segura y continua.
+    </p>
+    <div class="keywords">database migration</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Migration Evaluator – <span>AWS Migration Evaluator</span>
+    </div>
+    <p class="description">
+      Evalúa costos y beneficios de migrar cargas de trabajo a AWS.
+    </p>
+    <div class="keywords">cost analysis</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Migration Hub – <span>AWS Migration Hub</span>
+    </div>
+    <p class="description">
+      Seguimiento centralizado del progreso de las migraciones.
+    </p>
+    <div class="keywords">tracking</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      SCT – <span>AWS Schema Conversion Tool</span>
+    </div>
+    <p class="description">
+      Convierte esquemas de bases de datos a motores compatibles con AWS.
+    </p>
+    <div class="keywords">schema, conversion</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Snow Family – <span>AWS Snow Family</span>
+    </div>
+    <p class="description">
+      Transfiere grandes volúmenes de datos usando dispositivos físicos.
+    </p>
+    <div class="keywords">offline transfer</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🌐 Redes y entrega de contenido</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      API Gateway – <span>Amazon API Gateway</span>
+    </div>
+    <p class="description">
+      Crea, publica y administra APIs REST y WebSocket de forma segura y escalable.
+    </p>
+    <div class="keywords">APIs, REST, WebSocket</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      CloudFront – <span>Amazon CloudFront</span>
+    </div>
+    <p class="description">
+      Red de entrega de contenido (CDN) para distribuir datos con baja latencia.
+    </p>
+    <div class="keywords">CDN, caching</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Direct Connect – <span>AWS Direct Connect</span>
+    </div>
+    <p class="description">
+      Conexión de red dedicada entre AWS y entornos on‑premises.
+    </p>
+    <div class="keywords">dedicated network, hybrid</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Global Accelerator – <span>AWS Global Accelerator</span>
+    </div>
+    <p class="description">
+      Mejora la disponibilidad y el rendimiento del tráfico global.
+    </p>
+    <div class="keywords">latency, global traffic</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      PrivateLink – <span>AWS PrivateLink</span>
+    </div>
+    <p class="description">
+      Acceso privado y seguro a servicios sin exponer tráfico a Internet.
+    </p>
+    <div class="keywords">private access</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Route 53 – <span>Amazon Route 53</span>
+    </div>
+    <p class="description">
+      Servicio de DNS escalable y altamente disponible.
+    </p>
+    <div class="keywords">DNS, routing</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Transit Gateway – <span>AWS Transit Gateway</span>
+    </div>
+    <p class="description">
+      Conecta múltiples VPCs y redes on‑premises de forma centralizada.
+    </p>
+    <div class="keywords">network hub</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      VPC – <span>Amazon Virtual Private Cloud</span>
+    </div>
+    <p class="description">
+      Red virtual aislada dentro de AWS.
+    </p>
+    <div class="keywords">networking, subnets</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      VPN – <span>AWS VPN</span>
+    </div>
+    <p class="description">
+      Crea conexiones VPN seguras entre AWS y redes remotas.
+    </p>
+    <div class="keywords">VPN, encryption</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Site‑to‑Site VPN – <span>AWS Site‑to‑Site VPN</span>
+    </div>
+    <p class="description">
+      Conecta redes on‑premises con Amazon VPC mediante túneles VPN.
+    </p>
+    <div class="keywords">site-to-site</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Client VPN – <span>AWS Client VPN</span>
+    </div>
+    <p class="description">
+      Proporciona acceso seguro a usuarios remotos hacia AWS.
+    </p>
+    <div class="keywords">remote access</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>🔐 Seguridad, identidad y cumplimiento</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Artifact – <span>AWS Artifact</span>
+    </div>
+    <p class="description">
+      Acceso a informes de cumplimiento y documentación de auditoría de AWS.
+    </p>
+    <div class="keywords">compliance, reports</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Audit Manager – <span>AWS Audit Manager</span>
+    </div>
+    <p class="description">
+      Automatiza la recopilación de evidencias para auditorías.
+    </p>
+    <div class="keywords">audit, compliance</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      ACM – <span>AWS Certificate Manager</span>
+    </div>
+    <p class="description">
+      Administra certificados SSL/TLS para proteger comunicaciones.
+    </p>
+    <div class="keywords">SSL, TLS</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      CloudHSM – <span>AWS CloudHSM</span>
+    </div>
+    <p class="description">
+      Dispositivos HSM dedicados para el control total de claves criptográficas.
+    </p>
+    <div class="keywords">HSM, encryption</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Cognito – <span>Amazon Cognito</span>
+    </div>
+    <p class="description">
+      Autenticación y gestión de usuarios para aplicaciones web y móviles.
+    </p>
+    <div class="keywords">authentication, users</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Detective – <span>Amazon Detective</span>
+    </div>
+    <p class="description">
+      Investiga actividades sospechosas y problemas de seguridad.
+    </p>
+    <div class="keywords">security analysis</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Directory Service – <span>AWS Directory Service</span>
+    </div>
+    <p class="description">
+      Servicio administrado para Microsoft Active Directory.
+    </p>
+    <div class="keywords">Active Directory</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Firewall Manager – <span>AWS Firewall Manager</span>
+    </div>
+    <p class="description">
+      Administra reglas de firewall de forma centralizada.
+    </p>
+    <div class="keywords">firewall, policies</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      GuardDuty – <span>Amazon GuardDuty</span>
+    </div>
+    <p class="description">
+      Detección inteligente de amenazas y comportamientos maliciosos.
+    </p>
+    <div class="keywords">threat detection</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      IAM – <span>AWS Identity and Access Management</span>
+    </div>
+    <p class="description">
+      Gestiona identidades, roles y permisos en AWS.
+    </p>
+    <div class="keywords">roles, policies</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      IAM Identity Center – <span>AWS IAM Identity Center</span>
+    </div>
+    <p class="description">
+      Acceso centralizado con inicio de sesión único (SSO).
+    </p>
+    <div class="keywords">SSO</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Inspector – <span>Amazon Inspector</span>
+    </div>
+    <p class="description">
+      Evalúa vulnerabilidades en aplicaciones y workloads.
+    </p>
+    <div class="keywords">vulnerabilities</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      KMS – <span>AWS Key Management Service</span>
+    </div>
+    <p class="description">
+      Administra claves criptográficas para cifrado de datos.
+    </p>
+    <div class="keywords">encryption, keys</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Macie – <span>Amazon Macie</span>
+    </div>
+    <p class="description">
+      Descubre y protege datos sensibles almacenados en S3.
+    </p>
+    <div class="keywords">data protection</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      RAM – <span>AWS Resource Access Manager</span>
+    </div>
+    <p class="description">
+      Comparte recursos de AWS entre cuentas.
+    </p>
+    <div class="keywords">resource sharing</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Secrets Manager – <span>AWS Secrets Manager</span>
+    </div>
+    <p class="description">
+      Gestiona secretos como credenciales y claves API.
+    </p>
+    <div class="keywords">secrets</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Security Hub – <span>AWS Security Hub</span>
+    </div>
+    <p class="description">
+      Vista centralizada del estado de seguridad de AWS.
+    </p>
+    <div class="keywords">security posture</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Shield – <span>AWS Shield</span>
+    </div>
+    <p class="description">
+      Protección contra ataques DDoS.
+    </p>
+    <div class="keywords">DDoS</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      WAF – <span>AWS Web Application Firewall</span>
+    </div>
+    <p class="description">
+      Protege aplicaciones web contra ataques comunes.
+    </p>
+    <div class="keywords">web security</div>
+  </div>
+
+</div>
+</section>
+
+
+<section>
+<h2>⚡ Sin servidor (Serverless)</h2>
+<div class="grid">
+
+<div class="card"><div class="service-title">Lambda – <span>AWS Lambda</span></div><p class="description">Ejecuta código sin administrar servidores.</p><div class="keywords">FaaS</div></div>
+
+<div class="card"><div class="service-title">Fargate – <span>AWS Fargate</span></div><p class="description">Ejecuta contenedores sin administrar infraestructura.</p><div class="keywords">serverless containers</div></div>
+
+</div>
+</section>
+
+
+<section>
+<h2>💾 Almacenamiento</h2>
+<div class="grid">
+
+  <div class="card">
+    <div class="service-title">
+      Backup – <span>AWS Backup</span>
+    </div>
+    <p class="description">
+      Centraliza y automatiza respaldos de datos en servicios de AWS.
+    </p>
+    <div class="keywords">backup, recovery</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      EBS – <span>Amazon Elastic Block Store</span>
+    </div>
+    <p class="description">
+      Almacenamiento en bloques persistente para instancias EC2.
+    </p>
+    <div class="keywords">block storage</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      EFS – <span>Amazon Elastic File System</span>
+    </div>
+    <p class="description">
+      Sistema de archivos elástico y compartido en la nube.
+    </p>
+    <div class="keywords">file system, NFS</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Elastic Disaster Recovery – <span>Recuperación elástica ante desastres de AWS</span>
+    </div>
+    <p class="description">
+      Recuperación rápida de cargas de trabajo ante fallos o desastres.
+    </p>
+    <div class="keywords">disaster recovery, DR</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      FSx – <span>Amazon FSx</span>
+    </div>
+    <p class="description">
+      Sistemas de archivos administrados para Windows y cargas de alto rendimiento.
+    </p>
+    <div class="keywords">Windows, Lustre</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      S3 – <span>Amazon Simple Storage Service</span>
+    </div>
+    <p class="description">
+      Almacenamiento de objetos altamente escalable y duradero.
+    </p>
+    <div class="keywords">object storage</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      S3 Glacier – <span>Amazon S3 Glacier</span>
+    </div>
+    <p class="description">
+      Almacenamiento de archivo de bajo costo para datos a largo plazo.
+    </p>
+    <div class="keywords">archiving</div>
+  </div>
+
+  <div class="card">
+    <div class="service-title">
+      Storage Gateway – <span>AWS Storage Gateway</span>
+    </div>
+    <p class="description">
+      Integra almacenamiento on‑premises con servicios de almacenamiento en AWS.
+    </p>
+    <div class="keywords">hybrid storage</div>
+  </div>
+
+</div>
+</section>
+
+
+
+</main>
+
+<footer>
+AWS Certified Cloud Practitioner (CLF‑C02)
+</footer>
+
+</body>
+</html>
